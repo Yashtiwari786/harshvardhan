@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function triggerResumeDownload() {
     // Path: assets/handwritten_resume_updated.pdf (must exist)
-    const url = "https://drive.google.com/uc?export=view&id=177k3v_Z1YTyccR-Z36JyZPaXYtjoq6Zj";
+    const url = "/media/resume.pdf";
     const a = document.createElement('a');
     a.href = url;
     a.download = 'Harsh_Vardhan_Tiwari_Handwritten_Resume.pdf';
